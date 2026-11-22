@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-17T23:03:30.334154+00:00",
+  "generated_at": "2026-11-22T22:02:50.472492+00:00",
   "source_url": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list",
   "count": 714,
   "state_matrix_meta": {
@@ -625,7 +625,7 @@
         "리스크분석",
         "보험계리사"
       ],
-      "skillselect_min_points_189": 85,
+      "skillselect_min_points_189": null,
       "dama_count": 0,
       "dama_concessions": null,
       "state_nominations": {
@@ -1257,7 +1257,7 @@
         "축산",
         "컨설턴트"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 3,
       "dama_concessions": {
         "regions": [
@@ -1574,7 +1574,7 @@
         "조경",
         "축산"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 3,
       "dama_concessions": {
         "regions": [
@@ -2003,7 +2003,7 @@
         "페인터",
         "플러머"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 4,
       "dama_concessions": {
         "regions": [
@@ -2131,7 +2131,7 @@
         "에어컨기사",
         "에어컨및냉동기계공"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 7,
       "dama_concessions": {
         "regions": [
@@ -4032,7 +4032,7 @@
         "조경건축가",
         "조경설계"
       ],
-      "skillselect_min_points_189": 85,
+      "skillselect_min_points_189": null,
       "dama_count": 4,
       "dama_concessions": {
         "regions": [
@@ -4680,7 +4680,7 @@
         "운영",
         "운영관리자"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -4833,7 +4833,7 @@
         "언어치료사",
         "청각학자"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 4,
       "dama_concessions": {
         "regions": [
@@ -5045,7 +5045,7 @@
         "페인터",
         "피터"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 11,
       "dama_concessions": {
         "regions": [
@@ -5305,7 +5305,7 @@
         "변호사",
         "송무변호사"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 0,
       "dama_concessions": null,
       "state_nominations": {
@@ -5915,7 +5915,7 @@
         "바이오테크놀로지스트",
         "생명공학자"
       ],
-      "skillselect_min_points_189": 90,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -6163,7 +6163,7 @@
         "타일",
         "페인터"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 2,
       "dama_concessions": {
         "regions": [
@@ -6452,7 +6452,7 @@
         "타일",
         "페인터"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 5,
       "dama_concessions": {
         "regions": [
@@ -7326,7 +7326,7 @@
         "주방수납장제작기능사",
         "캐비닛메이커"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 2,
       "dama_concessions": {
         "regions": [
@@ -8121,7 +8121,7 @@
         "의사",
         "전문의"
       ],
-      "skillselect_min_points_189": 75,
+      "skillselect_min_points_189": null,
       "dama_count": 3,
       "dama_concessions": {
         "regions": [
@@ -8471,7 +8471,7 @@
         "페인터",
         "형틀목수"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 8,
       "dama_concessions": {
         "regions": [
@@ -8618,7 +8618,7 @@
         "페인터",
         "형틀목수"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 8,
       "dama_concessions": {
         "regions": [
@@ -8748,7 +8748,7 @@
         "지적측량",
         "측량사"
       ],
-      "skillselect_min_points_189": 85,
+      "skillselect_min_points_189": null,
       "dama_count": 0,
       "dama_concessions": null,
       "state_nominations": {
@@ -9006,7 +9006,7 @@
         "화학공학",
         "화학엔지니어"
       ],
-      "skillselect_min_points_189": 85,
+      "skillselect_min_points_189": null,
       "dama_count": 5,
       "dama_concessions": {
         "regions": [
@@ -9210,7 +9210,7 @@
       "keywords_ko": [
         "화학자"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 5,
       "dama_concessions": {
         "regions": [
@@ -9633,7 +9633,7 @@
         "차일드케어센터원장",
         "차일드케어워커"
       ],
-      "skillselect_min_points_189": 85,
+      "skillselect_min_points_189": null,
       "dama_count": 6,
       "dama_concessions": {
         "regions": [
@@ -9942,7 +9942,7 @@
         "치료사",
         "카이로프랙터"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 2,
       "dama_concessions": {
         "regions": [
@@ -10810,7 +10810,7 @@
         "작업치료",
         "치과"
       ],
-      "skillselect_min_points_189": 90,
+      "skillselect_min_points_189": null,
       "dama_count": 11,
       "dama_concessions": {
         "regions": [
@@ -12094,7 +12094,7 @@
         "예술품보존처리전문가",
         "전문가"
       ],
-      "skillselect_min_points_189": 90,
+      "skillselect_min_points_189": null,
       "dama_count": 0,
       "dama_concessions": null,
       "state_nominations": {
@@ -12332,7 +12332,7 @@
         "프로젝트",
         "현장소장"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 9,
       "dama_concessions": {
         "regions": [
@@ -14502,7 +14502,7 @@
         "무용수",
         "안무가"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 0,
       "dama_concessions": null,
       "state_nominations": {
@@ -15693,7 +15693,7 @@
         "피부과의사",
         "피부과전문의"
       ],
-      "skillselect_min_points_189": 85,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -16077,7 +16077,7 @@
         "영상의학과전문의",
         "전문의"
       ],
-      "skillselect_min_points_189": 75,
+      "skillselect_min_points_189": null,
       "dama_count": 2,
       "dama_concessions": {
         "regions": [
@@ -17115,7 +17115,7 @@
         "하수",
         "하수설비배관기능사"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 2,
       "dama_concessions": {
         "regions": [
@@ -17587,7 +17587,7 @@
         "초등학교교사",
         "특수교사"
       ],
-      "skillselect_min_points_189": 90,
+      "skillselect_min_points_189": null,
       "dama_count": 10,
       "dama_concessions": {
         "regions": [
@@ -17830,7 +17830,7 @@
         "세무회계사",
         "이코노미스트"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -18162,7 +18162,7 @@
         "작업치료",
         "치과"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 3,
       "dama_concessions": {
         "regions": [
@@ -18481,7 +18481,7 @@
         "측량",
         "토목"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 3,
       "dama_concessions": {
         "regions": [
@@ -18615,7 +18615,7 @@
         "측량",
         "토목"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 4,
       "dama_concessions": {
         "regions": [
@@ -18882,7 +18882,7 @@
         "페인터",
         "피터"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 10,
       "dama_concessions": {
         "regions": [
@@ -19029,7 +19029,7 @@
         "특수전기기능사",
         "페인터"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 5,
       "dama_concessions": {
         "regions": [
@@ -19332,7 +19332,7 @@
         "정비",
         "정비기능사"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -19440,7 +19440,7 @@
         "전자계측제어",
         "정비"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 3,
       "dama_concessions": {
         "regions": [
@@ -19549,7 +19549,7 @@
         "전자계측",
         "특수전자계측"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 2,
       "dama_concessions": {
         "regions": [
@@ -19660,7 +19660,7 @@
         "전자엔지니어",
         "회로설계"
       ],
-      "skillselect_min_points_189": 95,
+      "skillselect_min_points_189": null,
       "dama_count": 2,
       "dama_concessions": {
         "regions": [
@@ -19838,7 +19838,7 @@
         "의사",
         "전문의"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 5,
       "dama_concessions": {
         "regions": [
@@ -20043,7 +20043,7 @@
         "의사",
         "전문의"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -20161,7 +20161,7 @@
         "엔지니어링",
         "엔지니어링관리자"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 4,
       "dama_concessions": {
         "regions": [
@@ -20898,7 +20898,7 @@
         "환경컨설턴트",
         "회계감사"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 3,
       "dama_concessions": {
         "regions": [
@@ -21218,7 +21218,7 @@
         "환경",
         "환경관리자"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 3,
       "dama_concessions": {
         "regions": [
@@ -21333,7 +21333,7 @@
         "환경",
         "환경연구과학자"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 3,
       "dama_concessions": {
         "regions": [
@@ -21439,7 +21439,7 @@
         "기타환경과학자",
         "환경"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 3,
       "dama_concessions": {
         "regions": [
@@ -22340,7 +22340,7 @@
         "페인터",
         "플라스터러"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 5,
       "dama_concessions": {
         "regions": [
@@ -23772,7 +23772,7 @@
         "트럭정비",
         "피터"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 9,
       "dama_concessions": {
         "regions": [
@@ -24058,7 +24058,7 @@
         "피터",
         "피터웰더"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 8,
       "dama_concessions": {
         "regions": [
@@ -24718,7 +24718,7 @@
         "식품",
         "식품기술자"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 5,
       "dama_concessions": {
         "regions": [
@@ -24830,7 +24830,7 @@
         "프로",
         "프로축구선수"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 0,
       "dama_concessions": null,
       "state_nominations": {
@@ -24913,7 +24913,7 @@
         "임업전문가",
         "전문가"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -25806,7 +25806,7 @@
         "플러머",
         "피터"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 4,
       "dama_concessions": {
         "regions": [
@@ -25928,7 +25928,7 @@
         "의사",
         "전문의"
       ],
-      "skillselect_min_points_189": 75,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -26062,7 +26062,7 @@
         "전공의",
         "치과"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 10,
       "dama_concessions": {
         "regions": [
@@ -26303,7 +26303,7 @@
       "keywords_ko": [
         "지구물리학자"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 4,
       "dama_concessions": {
         "regions": [
@@ -26547,7 +26547,7 @@
         "타일",
         "페인터"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 6,
       "dama_concessions": {
         "regions": [
@@ -28490,7 +28490,7 @@
         "말조련사",
         "조련사"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 0,
       "dama_concessions": null,
       "state_nominations": {
@@ -29287,7 +29287,7 @@
         "측량",
         "토목"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 4,
       "dama_concessions": {
         "regions": [
@@ -30358,7 +30358,7 @@
         "클라우드",
         "해킹방어"
       ],
-      "skillselect_min_points_189": 100,
+      "skillselect_min_points_189": null,
       "dama_count": 0,
       "dama_concessions": null,
       "state_nominations": {
@@ -32133,7 +32133,7 @@
         "중환자",
         "중환자전문의"
       ],
-      "skillselect_min_points_189": 75,
+      "skillselect_min_points_189": null,
       "dama_count": 2,
       "dama_concessions": {
         "regions": [
@@ -32982,7 +32982,7 @@
         "페인터",
         "형틀목수"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 3,
       "dama_concessions": {
         "regions": [
@@ -33563,7 +33563,7 @@
         "토지",
         "토지경제학자"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 0,
       "dama_concessions": null,
       "state_nominations": {
@@ -33647,7 +33647,7 @@
         "조경건축가",
         "조경설계"
       ],
-      "skillselect_min_points_189": 85,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -34584,7 +34584,7 @@
         "생명",
         "생명과학자"
       ],
-      "skillselect_min_points_189": 90,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -34690,7 +34690,7 @@
         "기타생명과학자",
         "생명과학자"
       ],
-      "skillselect_min_points_189": 90,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -34871,7 +34871,7 @@
         "정비",
         "정비기능사"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 0,
       "dama_concessions": null,
       "state_nominations": {
@@ -35184,7 +35184,7 @@
         "열쇠",
         "전문가"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -35692,7 +35692,7 @@
         "전략컨설팅",
         "컨설턴트"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 0,
       "dama_concessions": null,
       "state_nominations": {
@@ -35878,7 +35878,7 @@
         "해양",
         "해양생물학자"
       ],
-      "skillselect_min_points_189": 95,
+      "skillselect_min_points_189": null,
       "dama_count": 2,
       "dama_concessions": {
         "regions": [
@@ -36522,7 +36522,7 @@
         "재료",
         "재료엔지니어"
       ],
-      "skillselect_min_points_189": 85,
+      "skillselect_min_points_189": null,
       "dama_count": 3,
       "dama_concessions": {
         "regions": [
@@ -37451,7 +37451,7 @@
         "진단",
         "치과"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 5,
       "dama_concessions": {
         "regions": [
@@ -37585,7 +37585,7 @@
         "진단검사의학과학자",
         "치과"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 4,
       "dama_concessions": {
         "regions": [
@@ -37831,7 +37831,7 @@
         "종양내과전문의",
         "치과"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 2,
       "dama_concessions": {
         "regions": [
@@ -37946,7 +37946,7 @@
         "전문가",
         "치과"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 5,
       "dama_concessions": {
         "regions": [
@@ -38072,7 +38072,7 @@
         "치과",
         "치료사"
       ],
-      "skillselect_min_points_189": 75,
+      "skillselect_min_points_189": null,
       "dama_count": 2,
       "dama_concessions": {
         "regions": [
@@ -38443,7 +38443,7 @@
         "티그용접",
         "피터"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 12,
       "dama_concessions": {
         "regions": [
@@ -38714,7 +38714,7 @@
         "정밀가공",
         "피터"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 8,
       "dama_concessions": {
         "regions": [
@@ -39031,7 +39031,7 @@
         "용접사",
         "피터"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 2,
       "dama_concessions": {
         "regions": [
@@ -39131,7 +39131,7 @@
       "keywords_ko": [
         "기상학자"
       ],
-      "skillselect_min_points_189": 85,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -39219,7 +39219,7 @@
       "keywords_ko": [
         "미생물학자"
       ],
-      "skillselect_min_points_189": 90,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -39449,7 +39449,7 @@
         "조산사",
         "치과"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 8,
       "dama_concessions": {
         "regions": [
@@ -39734,7 +39734,7 @@
         "측량",
         "토목"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 4,
       "dama_concessions": {
         "regions": [
@@ -40639,7 +40639,7 @@
         "프로그래머",
         "프론트엔드"
       ],
-      "skillselect_min_points_189": 90,
+      "skillselect_min_points_189": null,
       "dama_count": 3,
       "dama_concessions": {
         "regions": [
@@ -40739,7 +40739,7 @@
         "음악",
         "음악감독"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 0,
       "dama_concessions": null,
       "state_nominations": {},
@@ -41030,7 +41030,7 @@
         "연주자",
         "음악가"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 0,
       "dama_concessions": null,
       "state_nominations": {},
@@ -41097,7 +41097,7 @@
         "자연",
         "전문가"
       ],
-      "skillselect_min_points_189": 85,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -41589,7 +41589,7 @@
         "의사",
         "전문의"
       ],
-      "skillselect_min_points_189": 75,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -41707,7 +41707,7 @@
         "전문의",
         "정형외과"
       ],
-      "skillselect_min_points_189": 85,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -41894,7 +41894,7 @@
         "핵의학",
         "핵의학기술자"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -42268,7 +42268,7 @@
         "프랙티셔너",
         "환자간호"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 8,
       "dama_concessions": {
         "regions": [
@@ -42640,7 +42640,7 @@
         "중환자실",
         "환자간호"
       ],
-      "skillselect_min_points_189": 75,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -42839,7 +42839,7 @@
         "의사",
         "전문의"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 2,
       "dama_concessions": {
         "regions": [
@@ -43388,7 +43388,7 @@
         "전문의",
         "정형외과"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -43625,7 +43625,7 @@
         "안과검안전문가",
         "전문가"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 5,
       "dama_concessions": {
         "regions": [
@@ -43960,7 +43960,7 @@
         "정형외과",
         "정형외과전문의"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 3,
       "dama_concessions": {
         "regions": [
@@ -44172,7 +44172,7 @@
         "의족",
         "제작사"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 4,
       "dama_concessions": {
         "regions": [
@@ -44285,7 +44285,7 @@
         "치료사",
         "카이로프랙터"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -44475,7 +44475,7 @@
         "지적측량",
         "측량사"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -45072,7 +45072,7 @@
         "의사",
         "전문의"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 4,
       "dama_concessions": {
         "regions": [
@@ -45380,7 +45380,7 @@
         "페인터",
         "페인트시공"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 6,
       "dama_concessions": {
         "regions": [
@@ -45510,7 +45510,7 @@
         "판금",
         "패널비터"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 10,
       "dama_concessions": {
         "regions": [
@@ -45913,7 +45913,7 @@
         "병리과전문의",
         "전문의"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 2,
       "dama_concessions": {
         "regions": [
@@ -46442,7 +46442,7 @@
         "엔지니어",
         "자원공학"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -46803,7 +46803,7 @@
         "작업치료",
         "치과"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -46933,7 +46933,7 @@
         "재활치료",
         "치과"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 11,
       "dama_concessions": {
         "regions": [
@@ -47585,7 +47585,7 @@
         "페인터",
         "플러머"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 2,
       "dama_concessions": {
         "regions": [
@@ -47778,7 +47778,7 @@
         "하지",
         "하지질환전문가"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 7,
       "dama_concessions": {
         "regions": [
@@ -48823,7 +48823,7 @@
         "의료기관",
         "차의료기관관리자"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 0,
       "dama_concessions": null,
       "state_nominations": {
@@ -50636,7 +50636,7 @@
         "정신과",
         "정신과의사"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 5,
       "dama_concessions": {
         "regions": [
@@ -50758,7 +50758,7 @@
         "작업치료",
         "치과"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 5,
       "dama_concessions": {
         "regions": [
@@ -51700,7 +51700,7 @@
         "정보통신",
         "통신"
       ],
-      "skillselect_min_points_189": 85,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -52478,7 +52478,7 @@
         "케어워커",
         "환자간호"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 10,
       "dama_concessions": {
         "regions": [
@@ -52621,7 +52621,7 @@
         "치과",
         "환자간호"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 9,
       "dama_concessions": {
         "regions": [
@@ -52765,7 +52765,7 @@
         "치과",
         "환자간호"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 9,
       "dama_concessions": {
         "regions": [
@@ -52911,7 +52911,7 @@
         "치과",
         "환자간호"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 10,
       "dama_concessions": {
         "regions": [
@@ -53055,7 +53055,7 @@
         "케어",
         "환자간호"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 8,
       "dama_concessions": {
         "regions": [
@@ -53198,7 +53198,7 @@
         "치과",
         "환자간호"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 7,
       "dama_concessions": {
         "regions": [
@@ -53340,7 +53340,7 @@
         "클리닉",
         "환자간호"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 9,
       "dama_concessions": {
         "regions": [
@@ -53480,7 +53480,7 @@
         "치과",
         "환자간호"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 10,
       "dama_concessions": {
         "regions": [
@@ -53629,7 +53629,7 @@
         "치과",
         "환자간호"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 9,
       "dama_concessions": {
         "regions": [
@@ -53768,7 +53768,7 @@
         "치과",
         "환자간호"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 7,
       "dama_concessions": {
         "regions": [
@@ -53911,7 +53911,7 @@
         "치과",
         "환자간호"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 10,
       "dama_concessions": {
         "regions": [
@@ -54052,7 +54052,7 @@
         "치과",
         "환자간호"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 9,
       "dama_concessions": {
         "regions": [
@@ -54191,7 +54191,7 @@
         "치과",
         "환자간호"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 11,
       "dama_concessions": {
         "regions": [
@@ -55720,7 +55720,7 @@
         "홈통",
         "홈통시공배관기능사"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 3,
       "dama_concessions": {
         "regions": [
@@ -56912,7 +56912,7 @@
         "중학교교사",
         "특수교사"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 11,
       "dama_concessions": {
         "regions": [
@@ -57372,7 +57372,7 @@
         "판금기능사",
         "피터"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 5,
       "dama_concessions": {
         "regions": [
@@ -57877,7 +57877,7 @@
         "카펜터",
         "형틀목수"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 0,
       "dama_concessions": null,
       "state_nominations": {},
@@ -58531,7 +58531,7 @@
         "소셜워커",
         "케이스매니저"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 9,
       "dama_concessions": {
         "regions": [
@@ -59027,7 +59027,7 @@
         "사무",
         "사무변호사"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 0,
       "dama_concessions": null,
       "state_nominations": {
@@ -59140,7 +59140,7 @@
         "페인터",
         "플라스터러"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 3,
       "dama_concessions": {
         "regions": [
@@ -59274,7 +59274,7 @@
         "초음파사",
         "치과"
       ],
-      "skillselect_min_points_189": 75,
+      "skillselect_min_points_189": null,
       "dama_count": 7,
       "dama_concessions": {
         "regions": [
@@ -59495,7 +59495,7 @@
         "특수교사",
         "특수교육"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 4,
       "dama_concessions": {
         "regions": [
@@ -59624,7 +59624,7 @@
         "특수교육",
         "특수교육교사"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 5,
       "dama_concessions": {
         "regions": [
@@ -59830,7 +59830,7 @@
         "일반내과",
         "전문의"
       ],
-      "skillselect_min_points_189": 75,
+      "skillselect_min_points_189": null,
       "dama_count": 5,
       "dama_concessions": {
         "regions": [
@@ -59949,7 +59949,7 @@
         "의사",
         "전문의"
       ],
-      "skillselect_min_points_189": 85,
+      "skillselect_min_points_189": null,
       "dama_count": 3,
       "dama_concessions": {
         "regions": [
@@ -60070,7 +60070,7 @@
         "언어치료사",
         "치료사"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 10,
       "dama_concessions": {
         "regions": [
@@ -60652,7 +60652,7 @@
         "통계분석전문가",
         "통계학자"
       ],
-      "skillselect_min_points_189": 85,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -60899,7 +60899,7 @@
         "스톤메이슨",
         "조적공"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 5,
       "dama_concessions": {
         "regions": [
@@ -61557,7 +61557,7 @@
         "전문의",
         "정형외과"
       ],
-      "skillselect_min_points_189": 90,
+      "skillselect_min_points_189": null,
       "dama_count": 4,
       "dama_concessions": {
         "regions": [
@@ -61802,7 +61802,7 @@
         "측량사",
         "토목"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 7,
       "dama_concessions": {
         "regions": [
@@ -62756,7 +62756,7 @@
         "케이블",
         "특고압"
       ],
-      "skillselect_min_points_189": 70,
+      "skillselect_min_points_189": null,
       "dama_count": 2,
       "dama_concessions": {
         "regions": [
@@ -63273,7 +63273,7 @@
         "통신",
         "통신엔지니어"
       ],
-      "skillselect_min_points_189": 85,
+      "skillselect_min_points_189": null,
       "dama_count": 2,
       "dama_concessions": {
         "regions": [
@@ -63382,7 +63382,7 @@
         "통신현장엔지니어",
         "현장"
       ],
-      "skillselect_min_points_189": 85,
+      "skillselect_min_points_189": null,
       "dama_count": 2,
       "dama_concessions": {
         "regions": [
@@ -63617,7 +63617,7 @@
         "통신",
         "통신네트워크엔지니어"
       ],
-      "skillselect_min_points_189": 85,
+      "skillselect_min_points_189": null,
       "dama_count": 2,
       "dama_concessions": {
         "regions": [
@@ -63738,7 +63738,7 @@
         "통신망",
         "통신망설계"
       ],
-      "skillselect_min_points_189": 85,
+      "skillselect_min_points_189": null,
       "dama_count": 2,
       "dama_concessions": {
         "regions": [
@@ -63848,7 +63848,7 @@
         "판매",
         "행정"
       ],
-      "skillselect_min_points_189": 85,
+      "skillselect_min_points_189": null,
       "dama_count": 3,
       "dama_concessions": {
         "regions": [
@@ -64217,7 +64217,7 @@
         "테니스",
         "테니스코치"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 0,
       "dama_concessions": null,
       "state_nominations": {
@@ -65623,7 +65623,7 @@
         "대학강사",
         "대학교수"
       ],
-      "skillselect_min_points_189": 90,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -66021,7 +66021,7 @@
         "전문의",
         "정형외과"
       ],
-      "skillselect_min_points_189": 100,
+      "skillselect_min_points_189": null,
       "dama_count": 2,
       "dama_concessions": {
         "regions": [
@@ -66142,7 +66142,7 @@
         "부동산중개인",
         "프로퍼티매니저"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 0,
       "dama_concessions": null,
       "state_nominations": {
@@ -66787,7 +66787,7 @@
         "외과전문의",
         "정형외과"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 6,
       "dama_concessions": {
         "regions": [
@@ -67321,7 +67321,7 @@
         "페인터",
         "현장기술직"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 9,
       "dama_concessions": {
         "regions": [
@@ -67831,7 +67831,7 @@
         "티그용접",
         "피터"
       ],
-      "skillselect_min_points_189": 80,
+      "skillselect_min_points_189": null,
       "dama_count": 8,
       "dama_concessions": {
         "regions": [
@@ -67961,7 +67961,7 @@
         "장애인",
         "차일드케어"
       ],
-      "skillselect_min_points_189": 65,
+      "skillselect_min_points_189": null,
       "dama_count": 1,
       "dama_concessions": {
         "regions": [
@@ -68973,7 +68973,7 @@
       "keywords_ko": [
         "동물학자"
       ],
-      "skillselect_min_points_189": 95,
+      "skillselect_min_points_189": null,
       "dama_count": 0,
       "dama_concessions": null,
       "state_nominations": {

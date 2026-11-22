@@ -1,6 +1,6 @@
 {
-  "polled_at_aest": "2026-11-18T09:03:33+10:00",
-  "polled_at_utc": "2026-11-17T23:03:33.618018+00:00",
+  "polled_at_aest": "2026-11-23T08:02:53+10:00",
+  "polled_at_utc": "2026-11-22T22:02:53.271727+00:00",
   "cadence": "Weekly Monday 08:02 AEST (after daily 06:55 processing-times & Monday 07:15–07:45 DAMA/SID/GSM pollers)",
   "total_sources": 10,
   "verified_sources": 10,
@@ -91,8 +91,8 @@
       "contentCheckStatus": "ok",
       "ruleMatchStatus": "ok",
       "reviewStatus": "verified",
-      "bytes": 24126,
-      "sha256": "45953c16b4df8db8dc23cca3f6cd314c6892be16319c805776db48929386cba8"
+      "bytes": 4385,
+      "sha256": "20f2624d40abf2e87985dee9bc06fbb800b371e21c98b249e4539fa475da3c1e"
     },
     {
       "id": "sibling_dama_13",
@@ -105,7 +105,7 @@
       "ruleMatchStatus": "ok",
       "reviewStatus": "verified",
       "bytes": 8062260,
-      "sha256": "5e01d4f04c42fcfc45b05ebfd19dad0c59b127e528643c02eb24ec3fd6a34513"
+      "sha256": "1b746837788ea957077b7b1d46bf2b0c1927b6dcea10c74e81b916eb5894c265"
     },
     {
       "id": "sibling_processing_times_74",
@@ -118,7 +118,7 @@
       "ruleMatchStatus": "ok",
       "reviewStatus": "verified",
       "bytes": 118373,
-      "sha256": "51e0b09a3188a4e065ea6d880b4b4c5f76d073702ba6684c0bdfb357992ca86b"
+      "sha256": "9c6573d9a4cf9f709669a379a9594ac0fb226cd1c7094fa21a28b625d01cd06f"
     },
     {
       "id": "youtube_immispecialist_atom",
