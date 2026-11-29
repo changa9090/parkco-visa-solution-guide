@@ -1,6 +1,6 @@
 {
-  "polled_at_aest": "2026-11-23T08:02:53+10:00",
-  "polled_at_utc": "2026-11-22T22:02:53.271727+00:00",
+  "polled_at_aest": "2026-11-30T08:02:56+10:00",
+  "polled_at_utc": "2026-11-29T22:02:56.480753+00:00",
   "cadence": "Weekly Monday 08:02 AEST (after daily 06:55 processing-times & Monday 07:15–07:45 DAMA/SID/GSM pollers)",
   "total_sources": 10,
   "verified_sources": 10,
@@ -43,7 +43,7 @@
       "reviewStatus": "verified",
       "total_streams": 150,
       "observed_base_vacs": {},
-      "sha256": "0ab169e8525c9030d1815ec12767425367481ccc9d4051bbdd38f7328bf4f00f"
+      "sha256": "9747d61f560c16c1dc9d835c8160906166dcb57a4aedf0978bf5139098ad8e25"
     },
     {
       "id": "frl_migration_regs",
@@ -54,8 +54,8 @@
       "contentCheckStatus": "ok",
       "ruleMatchStatus": "ok",
       "reviewStatus": "verified",
-      "compilation": "291",
-      "sha256": "2fbcc5ba6182a19b2a890e5302d4f7c21fed5ed97c6e529969b6216b5aeda10a"
+      "compilation": "293",
+      "sha256": "f0415ca343d8137412b3f34f0899402e2476332f6ea1e69dd71e52fb0a2d33de"
     },
     {
       "id": "frl_csit_ssit_2026",
@@ -67,7 +67,7 @@
       "ruleMatchStatus": "ok",
       "reviewStatus": "verified",
       "compilation": "",
-      "sha256": "d9a2f537e35e92f0922d86a2fc5e30949d18b7178cf7085e1dba15e2573bbb72"
+      "sha256": "bd6fd5d92bc81fbe5dd9f555b6cc91083f1d1b217a359c6fc3d7b753b328d66b"
     },
     {
       "id": "frl_csol_2024",
@@ -92,7 +92,7 @@
       "ruleMatchStatus": "ok",
       "reviewStatus": "verified",
       "bytes": 4385,
-      "sha256": "20f2624d40abf2e87985dee9bc06fbb800b371e21c98b249e4539fa475da3c1e"
+      "sha256": "a8db580d964cbc72b9ec41e3ec18a7fa393546c7f33c52801868ea3ebe4f1761"
     },
     {
       "id": "sibling_dama_13",
@@ -104,8 +104,8 @@
       "contentCheckStatus": "ok",
       "ruleMatchStatus": "ok",
       "reviewStatus": "verified",
-      "bytes": 8062260,
-      "sha256": "1b746837788ea957077b7b1d46bf2b0c1927b6dcea10c74e81b916eb5894c265"
+      "bytes": 8096676,
+      "sha256": "ae93b3fb684f83aad64748b1a32a2296f3d6df18bd025449a83ff0f1d531d35c"
     },
     {
       "id": "sibling_processing_times_74",
@@ -117,8 +117,8 @@
       "contentCheckStatus": "ok",
       "ruleMatchStatus": "ok",
       "reviewStatus": "verified",
-      "bytes": 118373,
-      "sha256": "9c6573d9a4cf9f709669a379a9594ac0fb226cd1c7094fa21a28b625d01cd06f"
+      "bytes": 118520,
+      "sha256": "8a8f152e22b6ccd01ffb4f5717c27f21cefcd6e1d3c165b7e52b06d8af04f104"
     },
     {
       "id": "youtube_immispecialist_atom",

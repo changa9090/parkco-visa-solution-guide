@@ -698,21 +698,21 @@
         "stream_name": "100",
         "visa_type": "Partner",
         "p50_raw": "9 Months",
-        "p90_raw": "18 Months",
+        "p90_raw": "19 Months",
         "days_median": 274,
-        "days_p90": 548,
-        "official_updated": "02 November 2026"
+        "days_p90": 578,
+        "official_updated": "27 November 2026"
       }
     ],
     "101": [
       {
         "stream_name": "101",
         "visa_type": "Child",
-        "p50_raw": "29 Months",
-        "p90_raw": "33 Months",
-        "days_median": 883,
-        "days_p90": 1004,
-        "official_updated": "02 November 2026"
+        "p50_raw": "23 Months",
+        "p90_raw": "34 Months",
+        "days_median": 700,
+        "days_p90": 1035,
+        "official_updated": "27 November 2026"
       }
     ],
     "102": [
@@ -720,21 +720,21 @@
         "stream_name": "102",
         "visa_type": "Adoption",
         "p50_raw": "10 Months",
-        "p90_raw": "19 Months",
+        "p90_raw": "22 Months",
         "days_median": 304,
-        "days_p90": 578,
-        "official_updated": "02 November 2026"
+        "days_p90": 670,
+        "official_updated": "27 November 2026"
       }
     ],
     "117": [
       {
         "stream_name": "117",
         "visa_type": "Orphan Relative",
-        "p50_raw": "75 Months",
-        "p90_raw": "96 Months",
-        "days_median": 2283,
-        "days_p90": 2922,
-        "official_updated": "02 November 2026"
+        "p50_raw": "71 Months",
+        "p90_raw": "92 Months",
+        "days_median": 2161,
+        "days_p90": 2800,
+        "official_updated": "27 November 2026"
       }
     ],
     "132": [
@@ -745,7 +745,7 @@
         "p90_raw": "70 Months",
         "days_median": 2039,
         "days_p90": 2131,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       }
     ],
     "155": [
@@ -756,58 +756,58 @@
         "p90_raw": "6 Days",
         "days_median": 1,
         "days_p90": 6,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       }
     ],
     "157": [
       {
         "stream_name": "157",
         "visa_type": "Resident Return",
-        "p50_raw": "12 Days",
-        "p90_raw": "62 Days",
-        "days_median": 12,
-        "days_p90": 62,
-        "official_updated": "02 November 2026"
+        "p50_raw": "8 Days",
+        "p90_raw": "59 Days",
+        "days_median": 8,
+        "days_p90": 59,
+        "official_updated": "27 November 2026"
       }
     ],
     "186": [
       {
         "stream_name": "Agreement Pathway",
         "visa_type": "Employer Nomination",
-        "p50_raw": "44 Days",
+        "p50_raw": "11 Months",
         "p90_raw": "13 Months",
-        "days_median": 44,
+        "days_median": 335,
         "days_p90": 396,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Direct Entry Pathway",
         "visa_type": "Employer Nomination",
-        "p50_raw": "22 Months",
+        "p50_raw": "19 Months",
         "p90_raw": "24 Months",
-        "days_median": 670,
+        "days_median": 578,
         "days_p90": 730,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Transition Pathway",
         "visa_type": "Employer Nomination",
-        "p50_raw": "22 Months",
-        "p90_raw": "24 Months",
-        "days_median": 670,
-        "days_p90": 730,
-        "official_updated": "02 November 2026"
+        "p50_raw": "17 Months",
+        "p90_raw": "23 Months",
+        "days_median": 517,
+        "days_p90": 700,
+        "official_updated": "27 November 2026"
       }
     ],
     "188": [
       {
         "stream_name": "Business Innovation Extension",
         "visa_type": "Business Innovation",
-        "p50_raw": "7 Months",
+        "p50_raw": "9 Months",
         "p90_raw": "11 Months",
-        "days_median": 213,
+        "days_median": 274,
         "days_p90": 335,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       }
     ],
     "189": [
@@ -815,74 +815,74 @@
         "stream_name": "New Zealand",
         "visa_type": "Skilled Independent",
         "p50_raw": "56 Months",
-        "p90_raw": "62 Months",
+        "p90_raw": "71 Months",
         "days_median": 1704,
-        "days_p90": 1887,
-        "official_updated": "02 November 2026"
+        "days_p90": 2161,
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Points-Tested",
         "visa_type": "Skilled Independent",
-        "p50_raw": "90 Days",
-        "p90_raw": "9 Months",
-        "days_median": 90,
-        "days_p90": 274,
-        "official_updated": "02 November 2026"
+        "p50_raw": "3 Months",
+        "p90_raw": "10 Months",
+        "days_median": 91,
+        "days_p90": 304,
+        "official_updated": "27 November 2026"
       }
     ],
     "190": [
       {
         "stream_name": "190",
         "visa_type": "Skilled Nominated",
-        "p50_raw": "8 Months",
+        "p50_raw": "7 Months",
         "p90_raw": "16 Months",
-        "days_median": 244,
+        "days_median": 213,
         "days_p90": 487,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       }
     ],
     "191": [
       {
         "stream_name": "Regional Provisional Visa",
         "visa_type": "Skilled Regional",
-        "p50_raw": "7 Months",
-        "p90_raw": "11 Months",
-        "days_median": 213,
-        "days_p90": 335,
-        "official_updated": "09 November 2026"
+        "p50_raw": "8 Months",
+        "p90_raw": "10 Months",
+        "days_median": 244,
+        "days_p90": 304,
+        "official_updated": "27 November 2026"
       }
     ],
     "300": [
       {
         "stream_name": "300",
         "visa_type": "Prospective Marriage",
-        "p50_raw": "18 Months",
-        "p90_raw": "31 Months",
-        "days_median": 548,
-        "days_p90": 944,
-        "official_updated": "02 November 2026"
+        "p50_raw": "22 Months",
+        "p90_raw": "33 Months",
+        "days_median": 670,
+        "days_p90": 1004,
+        "official_updated": "27 November 2026"
       }
     ],
     "309": [
       {
         "stream_name": "309",
         "visa_type": "Partner",
-        "p50_raw": "21 Months",
-        "p90_raw": "35 Months",
-        "days_median": 639,
-        "days_p90": 1065,
-        "official_updated": "02 November 2026"
+        "p50_raw": "19 Months",
+        "p90_raw": "31 Months",
+        "days_median": 578,
+        "days_p90": 944,
+        "official_updated": "27 November 2026"
       }
     ],
     "400": [
       {
         "stream_name": "400",
         "visa_type": "Temporary Work",
-        "p50_raw": "12 Days",
-        "p90_raw": "41 Days",
-        "days_median": 12,
-        "days_p90": 41,
-        "official_updated": "02 November 2026"
+        "p50_raw": "10 days",
+        "p90_raw": "30 days",
+        "days_median": 10,
+        "days_p90": 30,
+        "official_updated": "27 November 2026"
       }
     ],
     "403": [
@@ -893,25 +893,25 @@
         "p90_raw": "3 Months",
         "days_median": 14,
         "days_p90": 91,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Foreign Government Agency",
         "visa_type": "Diplomatic",
-        "p50_raw": "42 Days",
+        "p50_raw": "37 Days",
         "p90_raw": "4 Months",
-        "days_median": 42,
+        "days_median": 37,
         "days_p90": 122,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Government Agreement",
         "visa_type": "Diplomatic",
-        "p50_raw": "21 Days",
-        "p90_raw": "41 Days",
-        "days_median": 21,
-        "days_p90": 41,
-        "official_updated": "02 November 2026"
+        "p50_raw": "15 Days",
+        "p90_raw": "37 Days",
+        "days_median": 15,
+        "days_p90": 37,
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Mobility Arrangement for Talented Early-professionals Scheme (MATES)",
@@ -920,38 +920,38 @@
         "p90_raw": "3 Months",
         "days_median": 69,
         "days_p90": 91,
-        "official_updated": "09 November 2026"
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Pacific Australia Labour Mobility Scheme",
         "visa_type": "Diplomatic",
         "p50_raw": "15 Days",
-        "p90_raw": "29 Days",
+        "p90_raw": "25 Days",
         "days_median": 15,
-        "days_p90": 29,
-        "official_updated": "02 November 2026"
+        "days_p90": 25,
+        "official_updated": "27 November 2026"
       }
     ],
     "407": [
       {
         "stream_name": "407",
         "visa_type": "Training",
-        "p50_raw": "15 Months",
-        "p90_raw": "19 Months",
-        "days_median": 457,
-        "days_p90": 578,
-        "official_updated": "02 November 2026"
+        "p50_raw": "10 Months",
+        "p90_raw": "16 Months",
+        "days_median": 304,
+        "days_p90": 487,
+        "official_updated": "27 November 2026"
       }
     ],
     "408": [
       {
         "stream_name": "Entertainment Activities",
         "visa_type": "Temporary Activity",
-        "p50_raw": "23 Days",
-        "p90_raw": "40 Days",
-        "days_median": 23,
-        "days_p90": 40,
-        "official_updated": "02 November 2026"
+        "p50_raw": "11 Days",
+        "p90_raw": "26 Days",
+        "days_median": 11,
+        "days_p90": 26,
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Exchange Arrangements",
@@ -960,83 +960,83 @@
         "p90_raw": "50 Days",
         "days_median": 29,
         "days_p90": 50,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Invited for Other Social and Cultural Activity",
         "visa_type": "Temporary Activity",
-        "p50_raw": "6 Days",
-        "p90_raw": "34 Days",
-        "days_median": 6,
-        "days_p90": 34,
-        "official_updated": "02 November 2026"
+        "p50_raw": "8 Days",
+        "p90_raw": "27 Days",
+        "days_median": 8,
+        "days_p90": 27,
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Religious Work",
         "visa_type": "Temporary Activity",
-        "p50_raw": "4 Months",
+        "p50_raw": "5 Months",
         "p90_raw": "10 Months",
-        "days_median": 122,
+        "days_median": 152,
         "days_p90": 304,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Research Activities",
         "visa_type": "Temporary Activity",
-        "p50_raw": "77 Days",
-        "p90_raw": "14 Months",
-        "days_median": 77,
-        "days_p90": 426,
-        "official_updated": "02 November 2026"
+        "p50_raw": "4 Months",
+        "p90_raw": "5 Months",
+        "days_median": 122,
+        "days_p90": 152,
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Special Programs",
         "visa_type": "Temporary Activity",
-        "p50_raw": "7 Days",
-        "p90_raw": "30 Days",
-        "days_median": 7,
-        "days_p90": 30,
-        "official_updated": "02 November 2026"
+        "p50_raw": "11 Days",
+        "p90_raw": "85 Days",
+        "days_median": 11,
+        "days_p90": 85,
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Sporting Activities",
         "visa_type": "Temporary Activity",
-        "p50_raw": "14 Days",
-        "p90_raw": "56 Days",
-        "days_median": 14,
-        "days_p90": 56,
-        "official_updated": "02 November 2026"
+        "p50_raw": "15 Days",
+        "p90_raw": "54 Days",
+        "days_median": 15,
+        "days_p90": 54,
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Superyacht Crew",
         "visa_type": "Temporary Activity",
-        "p50_raw": "8 Days",
-        "p90_raw": "15 Days",
-        "days_median": 8,
-        "days_p90": 15,
-        "official_updated": "02 November 2026"
+        "p50_raw": "4 Days",
+        "p90_raw": "56 Days",
+        "days_median": 4,
+        "days_p90": 56,
+        "official_updated": "27 November 2026"
       }
     ],
     "417": [
       {
         "stream_name": "417",
         "visa_type": "Working Holiday",
-        "p50_raw": "58 Days",
-        "p90_raw": "80 Days",
-        "days_median": 58,
-        "days_p90": 80,
-        "official_updated": "02 November 2026"
+        "p50_raw": "76 Days",
+        "p90_raw": "3 Months",
+        "days_median": 76,
+        "days_p90": 91,
+        "official_updated": "27 November 2026"
       }
     ],
     "445": [
       {
         "stream_name": "445",
         "visa_type": "Dependent Child",
-        "p50_raw": "26 Months",
-        "p90_raw": "33 Months",
-        "days_median": 791,
-        "days_p90": 1004,
-        "official_updated": "02 November 2026"
+        "p50_raw": "25 Months",
+        "p90_raw": "32 Months",
+        "days_median": 761,
+        "days_p90": 974,
+        "official_updated": "27 November 2026"
       }
     ],
     "461": [
@@ -1047,47 +1047,47 @@
         "p90_raw": "7 Months",
         "days_median": 152,
         "days_p90": 213,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       }
     ],
     "462": [
       {
         "stream_name": "462",
         "visa_type": "Work and Holiday",
-        "p50_raw": "7 Days",
-        "p90_raw": "74 Days",
-        "days_median": 7,
-        "days_p90": 74,
-        "official_updated": "02 November 2026"
+        "p50_raw": "3 Months",
+        "p90_raw": "4 Months",
+        "days_median": 91,
+        "days_p90": 122,
+        "official_updated": "27 November 2026"
       }
     ],
     "482": [
       {
         "stream_name": "Core Skills",
         "visa_type": "Skills In Demand",
-        "p50_raw": "6 Months",
+        "p50_raw": "3 Months",
         "p90_raw": "9 Months",
-        "days_median": 183,
+        "days_median": 91,
         "days_p90": 274,
-        "official_updated": "09 November 2026"
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Labour Agreement",
         "visa_type": "Skills In Demand",
         "p50_raw": "6 Months",
-        "p90_raw": "10 Months",
+        "p90_raw": "8 Months",
         "days_median": 183,
-        "days_p90": 304,
-        "official_updated": "09 November 2026"
+        "days_p90": 244,
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Nomination",
         "visa_type": "Skills In Demand",
-        "p50_raw": "36 Days",
-        "p90_raw": "9 months",
-        "days_median": 36,
-        "days_p90": 274,
-        "official_updated": "09 November 2026"
+        "p50_raw": "24 days",
+        "p90_raw": "7 months",
+        "days_median": 24,
+        "days_p90": 213,
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Specialist Skills",
@@ -1096,36 +1096,36 @@
         "p90_raw": "3 Months",
         "days_median": 59,
         "days_p90": 91,
-        "official_updated": "09 November 2026"
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Sponsorship",
         "visa_type": "Skills In Demand",
-        "p50_raw": "15 Days",
-        "p90_raw": "4 months",
-        "days_median": 15,
-        "days_p90": 122,
-        "official_updated": "09 November 2026"
+        "p50_raw": "19 days",
+        "p90_raw": "49 days",
+        "days_median": 19,
+        "days_p90": 49,
+        "official_updated": "27 November 2026"
       }
     ],
     "485": [
       {
         "stream_name": "Post-Higher Education Work",
         "visa_type": "Temporary Graduate",
-        "p50_raw": "16 Days",
-        "p90_raw": "33 Days",
-        "days_median": 16,
-        "days_p90": 33,
-        "official_updated": "02 November 2026"
+        "p50_raw": "20 Days",
+        "p90_raw": "3 Months",
+        "days_median": 20,
+        "days_p90": 91,
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Post-Vocational Education Work",
         "visa_type": "Temporary Graduate",
-        "p50_raw": "52 Days",
+        "p50_raw": "64 Days",
         "p90_raw": "4 Months",
-        "days_median": 52,
+        "days_median": 64,
         "days_p90": 122,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       }
     ],
     "491": [
@@ -1136,112 +1136,112 @@
         "p90_raw": "7 Months",
         "days_median": 122,
         "days_p90": 213,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "State/Territory Government Nominated Regional",
         "visa_type": "Skilled Work Regional",
-        "p50_raw": "17 Months",
-        "p90_raw": "30 Months",
-        "days_median": 517,
-        "days_p90": 913,
-        "official_updated": "02 November 2026"
+        "p50_raw": "5 Months",
+        "p90_raw": "21 Months",
+        "days_median": 152,
+        "days_p90": 639,
+        "official_updated": "27 November 2026"
       }
     ],
     "494": [
       {
         "stream_name": "Employer Sponsored",
         "visa_type": "Skilled Employer Sponsored Regional",
-        "p50_raw": "10 Months",
-        "p90_raw": "20 Months",
-        "days_median": 304,
-        "days_p90": 609,
-        "official_updated": "02 November 2026"
+        "p50_raw": "7 Months",
+        "p90_raw": "12 Months",
+        "days_median": 213,
+        "days_p90": 365,
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Labour Agreement",
         "visa_type": "Skilled Employer Sponsored Regional",
-        "p50_raw": "86 Days",
+        "p50_raw": "10 Months",
         "p90_raw": "13 Months",
-        "days_median": 86,
+        "days_median": 304,
         "days_p90": 396,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       }
     ],
     "500": [
       {
         "stream_name": "Foreign Affairs or Defence Sector",
         "visa_type": "Student",
-        "p50_raw": "1 Day",
-        "p90_raw": "25 Days",
-        "days_median": 1,
-        "days_p90": 25,
-        "official_updated": "02 November 2026"
+        "p50_raw": "6 Days",
+        "p90_raw": "48 Days",
+        "days_median": 6,
+        "days_p90": 48,
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Higher Education Sector",
         "visa_type": "Student",
-        "p50_raw": "25 Days",
+        "p50_raw": "27 Days",
         "p90_raw": "7 Months",
-        "days_median": 25,
+        "days_median": 27,
         "days_p90": 213,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Independent ELICOS Sector",
         "visa_type": "Student",
-        "p50_raw": "11 Days",
-        "p90_raw": "49 Days",
-        "days_median": 11,
-        "days_p90": 49,
-        "official_updated": "02 November 2026"
+        "p50_raw": "16 Days",
+        "p90_raw": "57 Days",
+        "days_median": 16,
+        "days_p90": 57,
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Non-Award Sector",
         "visa_type": "Student",
         "p50_raw": "Less than 1 Day",
-        "p90_raw": "23 Days",
+        "p90_raw": "9 Days",
         "days_median": 1,
-        "days_p90": 23,
-        "official_updated": "02 November 2026"
+        "days_p90": 9,
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Postgraduate Research Sector",
         "visa_type": "Student",
-        "p50_raw": "25 Days",
-        "p90_raw": "66 Days",
-        "days_median": 25,
-        "days_p90": 66,
-        "official_updated": "02 November 2026"
+        "p50_raw": "32 Days",
+        "p90_raw": "3 Months",
+        "days_median": 32,
+        "days_p90": 91,
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Schools Sector",
         "visa_type": "Student",
-        "p50_raw": "24 Days",
+        "p50_raw": "18 Days",
         "p90_raw": "7 Months",
-        "days_median": 24,
+        "days_median": 18,
         "days_p90": 213,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Vocational Education and Training Sector",
         "visa_type": "Student",
-        "p50_raw": "4 Months",
-        "p90_raw": "7 Months",
-        "days_median": 122,
-        "days_p90": 213,
-        "official_updated": "02 November 2026"
+        "p50_raw": "7 Months",
+        "p90_raw": "8 Months",
+        "days_median": 213,
+        "days_p90": 244,
+        "official_updated": "27 November 2026"
       }
     ],
     "590": [
       {
         "stream_name": "590",
         "visa_type": "Student Guardian",
-        "p50_raw": "34 Days",
+        "p50_raw": "33 Days",
         "p90_raw": "8 Months",
-        "days_median": 34,
+        "days_median": 33,
         "days_p90": 244,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       }
     ],
     "600": [
@@ -1249,28 +1249,28 @@
         "stream_name": "Business Visitor",
         "visa_type": "Visitor",
         "p50_raw": "7 Days",
-        "p90_raw": "23 Days",
+        "p90_raw": "28 Days",
         "days_median": 7,
-        "days_p90": 23,
-        "official_updated": "02 November 2026"
+        "days_p90": 28,
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Sponsored Family",
         "visa_type": "Visitor",
-        "p50_raw": "40 Days",
-        "p90_raw": "89 Days",
-        "days_median": 40,
-        "days_p90": 89,
-        "official_updated": "02 November 2026"
+        "p50_raw": "44 Days",
+        "p90_raw": "4 Months",
+        "days_median": 44,
+        "days_p90": 122,
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Tourist",
         "visa_type": "Visitor",
-        "p50_raw": "21 Days",
-        "p90_raw": "31 Days",
-        "days_median": 21,
-        "days_p90": 31,
-        "official_updated": "02 November 2026"
+        "p50_raw": "19 Days",
+        "p90_raw": "34 Days",
+        "days_median": 19,
+        "days_p90": 34,
+        "official_updated": "27 November 2026"
       }
     ],
     "601": [
@@ -1281,18 +1281,18 @@
         "p90_raw": "Less than 1 Day",
         "days_median": 1,
         "days_p90": 1,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       }
     ],
     "602": [
       {
         "stream_name": "602",
         "visa_type": "Medical Treatment",
-        "p50_raw": "21 Days",
+        "p50_raw": "25 Days",
         "p90_raw": "3 Months",
-        "days_median": 21,
+        "days_median": 25,
         "days_p90": 91,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       }
     ],
     "651": [
@@ -1303,7 +1303,7 @@
         "p90_raw": "Less than 1 Day",
         "days_median": 1,
         "days_p90": 1,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       }
     ],
     "771": [
@@ -1311,32 +1311,32 @@
         "stream_name": "771",
         "visa_type": "Transit",
         "p50_raw": "3 Days",
-        "p90_raw": "17 Days",
+        "p90_raw": "15 Days",
         "days_median": 3,
-        "days_p90": 17,
-        "official_updated": "02 November 2026"
+        "days_p90": 15,
+        "official_updated": "27 November 2026"
       }
     ],
     "801": [
       {
         "stream_name": "801",
         "visa_type": "Partner",
-        "p50_raw": "6 Months",
+        "p50_raw": "4 Months",
         "p90_raw": "19 Months",
-        "days_median": 183,
+        "days_median": 122,
         "days_p90": 578,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       }
     ],
     "802": [
       {
         "stream_name": "802",
         "visa_type": "Child",
-        "p50_raw": "21 Months",
-        "p90_raw": "31 Months",
-        "days_median": 639,
-        "days_p90": 944,
-        "official_updated": "02 November 2026"
+        "p50_raw": "20 Months",
+        "p90_raw": "32 Months",
+        "days_median": 609,
+        "days_p90": 974,
+        "official_updated": "27 November 2026"
       }
     ],
     "820": [
@@ -1344,10 +1344,10 @@
         "stream_name": "820",
         "visa_type": "Partner",
         "p50_raw": "21 Months",
-        "p90_raw": "30 Months",
+        "p90_raw": "29 Months",
         "days_median": 639,
-        "days_p90": 913,
-        "official_updated": "02 November 2026"
+        "days_p90": 883,
+        "official_updated": "27 November 2026"
       }
     ],
     "858": [
@@ -1358,16 +1358,16 @@
         "p90_raw": "24 Months",
         "days_median": 487,
         "days_p90": 730,
-        "official_updated": "09 November 2026"
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "National Innovation",
         "visa_type": "National Innovation",
-        "p50_raw": "78 Days",
-        "p90_raw": "7 Months",
-        "days_median": 78,
-        "days_p90": 213,
-        "official_updated": "02 November 2026"
+        "p50_raw": "75 Days",
+        "p90_raw": "4 Months",
+        "days_median": 75,
+        "days_p90": 122,
+        "official_updated": "27 November 2026"
       }
     ],
     "870": [
@@ -1378,7 +1378,7 @@
         "p90_raw": "4 months",
         "days_median": 122,
         "days_p90": 122,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Visa Application",
@@ -1387,7 +1387,7 @@
         "p90_raw": "9 Months",
         "days_median": 213,
         "days_p90": 274,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       }
     ],
     "887": [
@@ -1398,36 +1398,36 @@
         "p90_raw": "11 Months",
         "days_median": 304,
         "days_p90": 335,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       }
     ],
     "888": [
       {
         "stream_name": "Business Innovation",
         "visa_type": "Business Innovation & Investment",
-        "p50_raw": "9 Months",
+        "p50_raw": "10 Months",
         "p90_raw": "11 Months",
-        "days_median": 274,
+        "days_median": 304,
         "days_p90": 335,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
       },
       {
         "stream_name": "Investor",
-        "visa_type": "Business Innovation & Investment",
-        "p50_raw": "6 Months",
-        "p90_raw": "9 Months",
-        "days_median": 183,
-        "days_p90": 274,
-        "official_updated": "02 November 2026"
-      },
-      {
-        "stream_name": "Significant Investor",
         "visa_type": "Business Innovation & Investment",
         "p50_raw": "4 Months",
         "p90_raw": "6 Months",
         "days_median": 122,
         "days_p90": 183,
-        "official_updated": "02 November 2026"
+        "official_updated": "27 November 2026"
+      },
+      {
+        "stream_name": "Significant Investor",
+        "visa_type": "Business Innovation & Investment",
+        "p50_raw": "5 Months",
+        "p90_raw": "10 Months",
+        "days_median": 152,
+        "days_p90": 304,
+        "official_updated": "27 November 2026"
       }
     ],
     "988": [
@@ -1435,10 +1435,10 @@
         "stream_name": "988",
         "visa_type": "Maritime Crew",
         "p50_raw": "Less than 1 Day",
-        "p90_raw": "2 Days",
+        "p90_raw": "1 Day",
         "days_median": 1,
-        "days_p90": 2,
-        "official_updated": "02 November 2026"
+        "days_p90": 1,
+        "official_updated": "27 November 2026"
       }
     ]
   }

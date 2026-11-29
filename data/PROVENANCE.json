@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-22T22:02:50.472492+00:00",
+  "generated_at": "2026-11-29T22:02:53.706112+00:00",
   "read_only_policy": "strict_zero_mutation",
   "sources": [
     {
@@ -8,7 +8,7 @@
       "canonical_source_url": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list",
       "sha256": "98793863674b8c6c345ae3c28fceb457f7de9eecfa5f5c2c042f275fd9150548",
       "bytes": 1618990,
-      "verified_at": "2026-11-22T22:02:50.472492+00:00"
+      "verified_at": "2026-11-29T22:02:53.706112+00:00"
     },
     {
       "label": "Home Affairs Official Visa Finder Schema",
@@ -16,7 +16,7 @@
       "canonical_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-finder",
       "sha256": "926945fbb65550d1913fa741113cde72adc337d59bacd5b68880f66fc06d7bad",
       "bytes": 4783,
-      "verified_at": "2026-11-22T22:02:50.472492+00:00"
+      "verified_at": "2026-11-29T22:02:53.706112+00:00"
     },
     {
       "label": "YouTube @immispecialist Channel Official Video Catalog",
@@ -24,7 +24,7 @@
       "canonical_source_url": "https://www.youtube.com/@immispecialist/videos",
       "sha256": "176908127a63fc47e30c678d8407c56e6f8e3df618d2e6ee13ffff7973cddc37",
       "bytes": 80518,
-      "verified_at": "2026-11-22T22:02:50.472492+00:00"
+      "verified_at": "2026-11-29T22:02:53.706112+00:00"
     },
     {
       "label": "ABS ANZSCO 2022/2013 & Legislative Instrument Master",
@@ -32,7 +32,7 @@
       "canonical_source_url": "https://www.legislation.gov.au/F2024L01620/latest",
       "sha256": "716b8c584b09b3b540f18d89e5f6ad433facd350a0ea99a2b4a30048421c18cf",
       "bytes": 14723904,
-      "verified_at": "2026-11-22T22:02:50.472492+00:00"
+      "verified_at": "2026-11-29T22:02:53.706112+00:00"
     },
     {
       "label": "Korean & English ANZSCO Occupation Title Mapping",
@@ -40,15 +40,15 @@
       "canonical_source_url": "https://www.abs.gov.au/statistics/classifications/anzsco-australian-and-new-zealand-standard-classification-occupations",
       "sha256": "4d8ece117e011b66a4ec15b1842fe591f4078ab1b36239d32143fee5eb6d5e30",
       "bytes": 5853184,
-      "verified_at": "2026-11-22T22:02:50.472492+00:00"
+      "verified_at": "2026-11-29T22:02:53.706112+00:00"
     },
     {
       "label": "SkillSelect 139 Occupation Cut-Offs (GSM Navigator Feed)",
       "snapshot_file": "gsm_skillselect_data.json",
       "canonical_source_url": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skillselect/invitation-rounds",
-      "sha256": "20f2624d40abf2e87985dee9bc06fbb800b371e21c98b249e4539fa475da3c1e",
+      "sha256": "a8db580d964cbc72b9ec41e3ec18a7fa393546c7f33c52801868ea3ebe4f1761",
       "bytes": 4385,
-      "verified_at": "2026-11-22T22:02:50.472492+00:00"
+      "verified_at": "2026-11-29T22:02:53.706112+00:00"
     },
     {
       "label": "8-State Skilled Occupation Matrix (QLD/WA/SA/ACT/NSW/VIC/NT/TAS Feed)",
@@ -56,23 +56,23 @@
       "canonical_source_url": "https://changa9090.github.io/parkco-gsm-state-navigator/",
       "sha256": "069aa388903c1c5b80aaeb97a77ee9e09fd89858b4071f9c12c2d1bebfcc7ad0",
       "bytes": 199545,
-      "verified_at": "2026-11-22T22:02:50.472492+00:00"
+      "verified_at": "2026-11-29T22:02:53.706112+00:00"
     },
     {
       "label": "Australia 13 Regional DAMAs Enriched Dataset (DAMA Navigator Feed)",
       "snapshot_file": "dama_navigator_data.json",
       "canonical_source_url": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/labour-agreements/designated-area-migration-agreements",
-      "sha256": "1b746837788ea957077b7b1d46bf2b0c1927b6dcea10c74e81b916eb5894c265",
-      "bytes": 8062260,
-      "verified_at": "2026-11-22T22:02:50.472492+00:00"
+      "sha256": "ae93b3fb684f83aad64748b1a32a2296f3d6df18bd025449a83ff0f1d531d35c",
+      "bytes": 8096676,
+      "verified_at": "2026-11-29T22:02:53.706112+00:00"
     },
     {
       "label": "Home Affairs Live 74-Stream Processing Times (Tracker Feed)",
       "snapshot_file": "typed-manifest-v2.json",
       "canonical_source_url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/global-visa-processing-times",
-      "sha256": "9c6573d9a4cf9f709669a379a9594ac0fb226cd1c7094fa21a28b625d01cd06f",
-      "bytes": 118373,
-      "verified_at": "2026-11-22T22:02:50.472492+00:00"
+      "sha256": "8a8f152e22b6ccd01ffb4f5717c27f21cefcd6e1d3c165b7e52b06d8af04f104",
+      "bytes": 118520,
+      "verified_at": "2026-11-29T22:02:53.706112+00:00"
     }
   ]
 }
