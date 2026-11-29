@@ -2202,6 +2202,7 @@
       if (window.ParkCoHandoff && typeof window.ParkCoHandoff.openPrefilledJotform === "function") {
         window.ParkCoHandoff.openPrefilledJotform({
           lang: enMode ? "en" : "ko",
+          formKey: enMode ? "immi_en" : "immi_ko",
           toolId: "parkco-visa-solution-guide",
           briefText: text,
           fields: clientName ? { name: clientName } : {},
@@ -2209,8 +2210,8 @@
         return;
       }
       const jfUrl = enMode
-        ? `https://form.jotform.com/262833157380863?whatQuestions35=${encodeURIComponent(text.slice(0, 3500))}`
-        : `https://form.jotform.com/212498518526868?q10_textarea10=${encodeURIComponent(text.slice(0, 3500))}`;
+        ? `https://form.jotform.com/262833157380863?pleaseDescribe=${encodeURIComponent(text.slice(0, 2800))}`
+        : `https://form.jotform.com/220391469091053?input14=${encodeURIComponent(text.slice(0, 2800))}`;
       window.open(jfUrl, "_blank", "noopener,noreferrer");
     });
 
