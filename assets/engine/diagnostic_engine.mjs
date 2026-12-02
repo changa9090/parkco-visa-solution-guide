@@ -134,7 +134,7 @@ export function calculateGsmPoints(payload = {}) {
   const pQual = QUAL_POINTS[qual] ?? 0;
   const pAuStudy = auStudyOk ? 5 : 0;
   const pSpecEdu =
-    auStudyOk && (qual === "phd" || qual === "bachelor_masters") && Boolean(payload.masters_research_stem)
+    (qual === "phd" || qual === "bachelor_masters") && Boolean(payload.masters_research_stem)
       ? 10
       : 0;
   const pRegStudy = auStudyOk && Boolean(payload.regional_study) ? 5 : 0;

@@ -436,7 +436,7 @@
     },
     {
       sel: '#diag-partner-pts option[value="skilled_partner"]',
-      text: "Partner with Skills Assessment + Competent English (+10 pts)",
+      text: "Partner under 45, Competent English, skills assessment (not for 485), co-applicant (+10 pts)",
     },
     { sel: '#diag-partner-pts option[value="english_partner"]', text: "Partner with Competent English Only (+5 pts)" },
     {
